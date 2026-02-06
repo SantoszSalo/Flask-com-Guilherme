@@ -1,0 +1,212 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans",
+        "Droid Sans", "Helvetica Neue", sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    background: #f4f6f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 15px;
+    color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 100%;
+    max-width: 760px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* ===== CABEÇALHO ===== */
+.cabecalho {
+    background: linear-gradient(135deg, #dc2626, #b91c1c);
+    color: #fff;
+    padding: 24px 28px;
+}
+
+.cabecalho h1 {
+    font-size: 1.6rem;
+    margin-bottom: 4px;
+}
+
+.subtitulo {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* ===== CONTEÚDO ===== */
+.conteudo {
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ===== ALERTAS ===== */
+.alerta {
+    border-radius: 12px;
+    padding: 18px 20px;
+}
+
+.alerta h2 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.alerta p {
+    font-size: 0.9rem;
+}
+
+/* AVISO */
+.alerta-aviso {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+/* PERIGO */
+.alerta-perigo {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* ===== INFORMAÇÕES ===== */
+.informacoes h3 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    color: #111827;
+}
+
+.dados-funcionario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    background: #f9fafb;
+    border-radius: 12px;
+    padding: 18px 20px;
+}
+
+.dados-coluna p {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+/* ===== FORM ===== */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* ===== CONFIRMAÇÃO ===== */
+.confirmacao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f9fafb;
+    padding: 14px 16px;
+    border-radius: 10px;
+}
+
+.checkbox {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.checkbox-label {
+    font-size: 0.9rem;
+    cursor: pointer;
+    color: #374151;
+}
+
+/* ===== BOTÕES ===== */
+.grupo-botoes {
+    display: flex;
+    gap: 14px;
+}
+
+/* BOTÃO BASE */
+.botao {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+/* PRIMÁRIO (EXCLUIR) */
+.botao-primario {
+    background: #dc2626;
+    color: #fff;
+    border: none;
+}
+
+.botao-primario:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+/* SECUNDÁRIO */
+.botao-secundario {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.botao-secundario:hover {
+    background: #d1d5db;
+    transform: translateY(-2px);
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background: #f9fafb;
+    padding: 14px 20px;
+    font-size: 0.8rem;
+    color: #6b7280;
+    text-align: center;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* ===== MENSAGEM ===== */
+.mensagem {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 600px) {
+    .dados-funcionario {
+        grid-template-columns: 1fr;
+    }
+
+    .grupo-botoes {
+        flex-direction: column;
+    }
+}

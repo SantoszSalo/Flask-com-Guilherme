@@ -1,45 +1,165 @@
-body {
+/* ===== RESET ===== */
+* {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-        sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans",
+        "Droid Sans", "Helvetica Neue", sans-serif;
 }
 
-code {
-    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-        monospace;
-}
-
-.App {
-    text-align: center;
-}
-
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
-}
-
-.App-header {
-    background-color: #282c34;
+/* ===== BODY ===== */
+body {
+    background: #f4f6f8;
+    color: #333;
     min-height: 100vh;
+}
+
+/* ===== APP ===== */
+.app {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ===== CABEÇALHO ===== */
+header {
+    background: #1f2937;
+    color: #fff;
+    padding: 18px 24px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+/* ===== MAIN ===== */
+main {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TABELA ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+thead {
+    background: #2563eb;
+    color: #fff;
+}
+
+thead th {
+    text-align: left;
+    padding: 14px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #f9fafb;
+}
+
+tbody td {
+    padding: 12px;
+    font-size: 0.9rem;
+}
+
+/* ===== AÇÕES ===== */
+tbody td:last-child {
     display: flex;
-    flex-direction: column;
+    gap: 12px;
+}
+
+tbody a {
+    color: #2563eb;
+    font-size: 1rem;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+tbody a:hover {
+    transform: scale(1.15);
+}
+
+/* ÍCONES ESPECÍFICOS */
+tbody a[title="Editar"] {
+    color: #2563eb;
+}
+
+tbody a[title="Ver detalhes"] {
+    color: #16a34a;
+}
+
+tbody a[title="Apagar"] {
+    color: #dc2626;
+}
+
+tbody a[title="Apagar"]:hover {
+    color: #b91c1c;
+}
+
+/* ===== BOTÃO NOVO ===== */
+.novo-botao {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.novo-botao a {
+    display: inline-flex;
     align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+    gap: 8px;
+    background: #2563eb;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.App-link {
-    color: #61dafb;
+.novo-botao a:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
 }
 
-.heart {
-    color: #ff0000;
-}
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
 
-.small {
-    font-size: 0.75rem;
+    thead {
+        display: none;
+    }
+
+    tbody tr {
+        background: #fff;
+        margin-bottom: 15px;
+        border-radius: 10px;
+        padding: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    tbody td {
+        padding: 8px 0;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    tbody td:last-child {
+        justify-content: flex-start;
+        gap: 16px;
+    }
 }
